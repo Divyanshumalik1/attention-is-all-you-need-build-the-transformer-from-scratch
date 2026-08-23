@@ -91,7 +91,7 @@ import torch
 def stack_padded_sequences_to_batch(padded_sequences):
     """Stack a list of equal-length padded id sequences into a 2D LongTensor batch."""
     # PyTorch automatically builds a 2D (B, L) tensor if the input is a list of equal-length lists
-    
+    # can also use tensor.stack
     padded_sequences_tensor = torch.tensor(padded_sequences, dtype=torch.long)
     return padded_sequences_tensor
 
